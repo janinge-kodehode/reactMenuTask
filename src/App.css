@@ -1,0 +1,140 @@
+body {
+  overflow: hidden;
+}
+
+.app {
+  min-height: 100vh;
+  background: #fdfdf9;
+  color: #2c2c2c;
+  font-family: 'Georgia', serif;
+  padding: 3rem 2rem;
+}
+
+.app::after {
+  content: url(./assets/food.jpg);
+  position: absolute;
+  z-index: -1;
+  left: 650px;
+  top: 50px;
+  scale: 120%;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #3b2f2f;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  border-bottom: 2px solid #d4a373;
+  padding-bottom: 0.5rem;
+  text-align: center;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item {
+  font-size: 1.4rem;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  margin-bottom: 0.6rem;
+}
+
+.menu-item:hover {
+  background: #f4e1d2;
+  transform: translateX(4px);
+  color: #4a2f1e;
+}
+
+.card {
+  background: #fffdf7;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  position: relative;
+  animation: slideIn 0.4s ease;
+  height: fit-content;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.card-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #3b2f2f;
+}
+
+.card-price {
+  font-size: 1.4rem;
+  color: #d17a22;
+  margin-bottom: 0.5rem;
+}
+
+.card-category {
+  font-size: 1rem;
+  font-style: italic;
+  color: #777;
+  margin-bottom: 1.2rem;
+}
+
+.card-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+  color: #4a2f1e;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.3rem;
+}
+
+.ingredients {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ingredients li {
+  font-size: 1rem;
+  margin: 0.3rem 0;
+  color: #333;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #b85c38;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.close-btn:hover {
+  color: #6e3b26;
+  transform: scale(1.2);
+}
